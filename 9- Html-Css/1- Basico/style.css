@@ -1,0 +1,48 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "arial";
+    font-size: 15;
+}
+
+h1{
+    color: rgb(228, 13, 13, 0.993);
+    font-size: 30px;
+    text-align: center;
+}
+
+p {
+    margin: 20px;
+    font-size: 20px;
+    font-family: "gigi";
+}
+
+
+
+.paragrafo-1 {
+color: rgb(228, 13, 13, 0.993);
+font-family: "verdana";
+}
+
+a {
+    display: block;
+    color: rgb(228, 13, 13, 0.993);
+    text-decoration: none;
+    margin: 5px;
+}
+
+button {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.993);
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+
